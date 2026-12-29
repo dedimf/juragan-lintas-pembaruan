@@ -1,14 +1,14 @@
 {
  "apk": 2,
- "isi": 17,
- "nama": "0.8",
- "berkas": "juragan-lintas-17.zip",
- "ukuran": 69370201,
- "sha256": "23b842890244b242efa043fca81da602a57d4abf76d0198b7e07bd6ddaf4e0d5",
+ "isi": 18,
+ "nama": "0.8.1",
+ "berkas": "juragan-lintas-18.zip",
+ "ukuran": 69303244,
+ "sha256": "25061165d1aab03a8379d93187306edc55c606fa0cdf66df4c87ad55932c0788",
  "kecil": {
-  "berkas": "juragan-lintas-17-kecil.zip",
-  "ukuran": 3558128,
-  "sha256": "ec043d54c18f8e78e4469d24dbe3e722ab78ac1fabbebbdbaed87f0b6b51b547",
+  "berkas": "juragan-lintas-18-kecil.zip",
+  "ukuran": 3491171,
+  "sha256": "951ccd3715526c9ed2a15ad62a6e2ca2861803f49477ef9f24f708bf21ea4839",
   "dasar": "2ceaf30142cdaa8256cd1d21fe80a737b2f9831a48bda72c090f0aa5a7d0378e"
  }
 }
