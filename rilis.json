@@ -1,7 +1,7 @@
 {
  "apk": 2,
- "isi": 34,
- "nama": "1.13",
+ "isi": 35,
+ "nama": "1.14",
  "jalur": [
   [
    {
@@ -24,6 +24,11 @@
     "berkas": "juragan-lintas-34.zip",
     "ukuran": 28458546,
     "sha256": "da9fd4b0f5ec90efac2330c10e3a48ca724bfae8deba9478f4df9294d84f03b7"
+   },
+   {
+    "berkas": "juragan-lintas-35.zip",
+    "ukuran": 85135621,
+    "sha256": "5b60a475792e1528ba89684eb4ea19124ea09a0884cba6a15676a50ebbc25bb3"
    }
   ],
   [
@@ -41,6 +46,11 @@
     "berkas": "juragan-lintas-34.zip",
     "ukuran": 28458546,
     "sha256": "da9fd4b0f5ec90efac2330c10e3a48ca724bfae8deba9478f4df9294d84f03b7"
+   },
+   {
+    "berkas": "juragan-lintas-35.zip",
+    "ukuran": 85135621,
+    "sha256": "5b60a475792e1528ba89684eb4ea19124ea09a0884cba6a15676a50ebbc25bb3"
    }
   ]
  ]
